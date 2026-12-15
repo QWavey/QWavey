@@ -1,8 +1,10 @@
-# Hey Hey! Greetings from Germany!
+# HeyHey! Greetings from Germany!
 
-I'm QWavey. I build software with friends, break things to fix them better, and try to leave the world a little more secure than I found it.
+I'm QWavey. I build software with friends, break things to fix them better, and try to leave the world a little diffrent than I found it.
 
-I've been on a PC and a mobile device since I was six years old. My first device was a Samsung S3 mini, lol. Young, I know, but that's where my experience comes from. I wake up with it every day.
+I've been on a PC and a mobile device since I was six years old. Young, I know, but that's where my experience comes from.
+
+My first device was a Samsung S3 mini. But somewhere I needed to start. I wake up with new experience every day.
 
 Coming up with new project ideas is what keeps me going. Friends matter most to me.
 
