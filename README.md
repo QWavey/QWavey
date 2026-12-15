@@ -6,10 +6,6 @@ I've been on a PC and a mobile device since I was six years old. My first device
 
 Coming up with new project ideas is what keeps me going. Friends matter most to me.
 
-## Get in Touch
-
-Open an issue on any of my repos if you want to reach me. My Discord is sniper74.
-
 ## GitHub Analytics
 
 <p align="center">
@@ -29,6 +25,11 @@ Open an issue on any of my repos if you want to reach me. My Discord is sniper74
 The repos here cover software development, security research, and tools that try to make things work better.
 
 ---
+
+
+## Get in Touch
+
+Open an issue on any of my repos if you want to reach me. My Discord is sniper74.
 
 ## Disclaimer
 
